@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+beautifulsoup4
+pydantic
+pandas
+pyarrow
+requests
+selenium
+playwright
+python-dotenv
+openpyxl
+google-genai
+scikit-learn
+matplotlib
+seaborn
